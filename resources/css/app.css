@@ -1,0 +1,44 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+
+@theme {
+  --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
+    'Segoe UI Symbol', 'Noto Color Emoji';
+  --color-cream: #f7f1e8;
+  --color-gold: #d8b889;
+  --color-text: #3a3a3a;
+}
+
+/* Base styling */
+body {
+  @apply bg-[var(--color-cream)] text-[var(--color-text)] font-sans;
+}
+
+/* Komponen kecil biar konsisten */
+.btn-gold {
+  @apply bg-[var(--color-gold)] text-white rounded-full px-4 py-2 hover:bg-yellow-600 transition;
+}
+
+.shadow-soft {
+  box-shadow: 0 6px 25px rgba(0, 0, 0, 0.05);
+}
+
+.book-card {
+  @apply flex flex-col items-center w-40;
+}
+
+.book-card img {
+  @apply rounded-md;
+}
+
+.book-card p {
+  @apply mt-3 text-sm font-medium text-center;
+}
+
+.book-card button {
+  @apply mt-2 text-sm bg-[var(--color-gold)] text-white px-4 py-1 rounded-full;
+}
